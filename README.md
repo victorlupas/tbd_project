@@ -31,3 +31,6 @@ Datele pregătite la O1 au fost încărcate în **Google BigQuery Sandbox** (dat
 * Cele 576 de fișiere Parquet mici rezultate din partiționarea Hive în Spark au fost agregate cu `pyarrow.dataset` în calupuri optime înainte de încărcarea în BigQuery.
 * Deoarece BigQuery Sandbox aplică o expirare automată de 60 de zile partițiilor temporale pe date istorice (2005–2022), s-a utilizat **Integer Range Partitioning** pe coloana `review_year`, păstrând datele active și asigurând *partition pruning* la filtrarea pe ani.
 * Sortarea fizică după `review_date`, `business_id` și `user_id` reduce semnificativ volumul de date scanat (*Bytes processed*) în operațiile `JOIN` dintre tabela de fapte și dimensiuni.
+
+* Celulele care conțin codul relevant pentru obiectivul 2 din fișierul `ob2_tbd.ipynb` sunt celulele 3 și 6.
+* Print screen-uri relevante pentru obiectivul 2 se găsesc în fișierul `ob2_ss.pdf`
